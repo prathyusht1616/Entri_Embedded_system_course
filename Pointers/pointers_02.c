@@ -21,12 +21,14 @@ int main()
     float *temperature_ptr;
     temperature_ptr = &temperature;
     printf("Address using pointer: %p\n", &temperature_ptr); //using a pointer
+    printf("Address of temperature_ptr: %p\n", temperature_ptr);
+    float **temperature_ptr = &temperature_ptr;
     printf("Temperature in Celcius: %.2f C\n", temperature_ptr); //just print 
     printf("Temperature in Celcius: %.2f C\n", *temperature_ptr); //*temperature_ptr means enter inside '*' dereference
     if (temperature_ptr == &temperature)
     {
         printf("both address are same!!\n");
-    }
+    } 
     return 0;
     //
 

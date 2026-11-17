@@ -10,7 +10,7 @@ Syntax: data_type *pointer_name; ---> declaration (eg: float *temperature_ptr;)
 int main()
 {
     float temperature =99.98; // in celsius (c)
-    //printing the adress of variable 'temperature' - & | format specifier for address: %p
+    //printing the adress of  variable 'temperature' - & | format specifier for address: %p
     printf("Address using &: %p\n", &temperature); //using & operator
     printf("Temperature in Celcius: %.2f C\n\n", temperature); //
 
@@ -24,6 +24,7 @@ int main()
         printf("both address are same!!\n");
     }
     return 0;
+    // * is used to dereference the pointer and access the value stored at the address it points to.  
     //
 
 }
